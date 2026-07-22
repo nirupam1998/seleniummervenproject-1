@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="suite">
+	<test name="test1">
+		
+		<groups>
+			<run>
+				<!-- <include name="sanity"></include> -->
+				<!-- <include name="functional"></include> -->
+				<exclude name="functional"></exclude>
+			</run>
+		</groups>
+	
+		<classes>
+			<class name="Day45_Dependency_Grouping.SignupTests"></class>
+			<class name="Day45_Dependency_Grouping.Login"></class>
+			<class name="Day45_Dependency_Grouping.PaymentTest"></class>
+		</classes>
+	</test>
+</suite>
